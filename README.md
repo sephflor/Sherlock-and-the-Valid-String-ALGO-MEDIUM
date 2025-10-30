@@ -1,1 +1,1 @@
-# Sherlock-and-the-Valid-String-ALGO-MEDIUM
+# Sherlock-and-the-Valid-String-ALGO-MEDIUM.The function counts character frequencies and then counts how many characters have each frequency. A string is “valid” if all frequencies are equal, or if exactly one character can be removed or reduced by one to make frequencies equal.
